@@ -11,6 +11,7 @@ import c6Image from './images/c6.jpg';
 import c7Image from './images/c7.jpg';
 import c8Image from './images/c8.jpg';
 import c9Image from './images/c9.jpg';
+import c10Image from './images/c10.jpg';
 import './Styles/Certifications.css';
 
 export default function Certifications() {
@@ -23,7 +24,9 @@ const certificates = [
 { id: 6, image: c6Image, title: 'Certificate 6', link: 'https://verify.onwingspan.com/' },
 { id: 7, image: c7Image, title: 'Certificate 7', link: 'https://www.udemy.com/certificate/UC-e4d79775-f884-45df-b9f4-42ce09f7a8d6/' },
 { id: 8, image: c8Image, title: 'Certificate 8', link: 'https://www.futureskillsprime.in:443//LX/ecertificate/verification?id=43040910-18690-775809-7' },
-{ id: 9, image: c9Image, title: 'Certificate 9', link: 'https://drive.google.com/file/d/1Od_9uycGe0SZe8IB40modqHEds-sOidH/view' }
+{ id: 9, image: c9Image, title: 'Certificate 9', link: 'https://drive.google.com/file/d/1Od_9uycGe0SZe8IB40modqHEds-sOidH/view' },
+{ id: 10, image: c10Image, title: 'Certificate 10', link: 'https://www.scholarhat.com/certificate/verify?code=UA0W021226' }
+
 ];
 
 

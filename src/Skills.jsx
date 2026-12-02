@@ -187,6 +187,11 @@ const skills = [
   name: "C-language",
   icon: "c/c-original.svg",
   }
+  ,
+   {
+  name: "Docker",
+  icon: "docker/docker-original.svg",
+  }
 
  
 ];
