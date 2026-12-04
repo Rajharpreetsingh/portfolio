@@ -188,9 +188,14 @@ const skills = [
   icon: "c/c-original.svg",
   }
   ,
-   {
+  {
   name: "Docker",
   icon: "docker/docker-original.svg",
+  }
+  ,
+  {
+  name: "TypeScript",
+  icon: "typescript/typescript-original.svg",
   }
 
  
