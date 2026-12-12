@@ -197,7 +197,11 @@ const skills = [
   name: "TypeScript",
   icon: "typescript/typescript-original.svg",
   }
-
+  ,
+  {
+  name: "Mongo DB",
+  icon: "mongodb/mongodb-original.svg",
+  }
  
 ];
 
