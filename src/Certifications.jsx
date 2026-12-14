@@ -13,6 +13,7 @@ import c8Image from './images/c8.jpg';
 import c9Image from './images/c9.jpg';
 import c10Image from './images/c10.jpg';
 import c11Image from './images/c11.jpg';
+import c12Image from './images/c12.jpg';
 import './Styles/Certifications.css';
 
 export default function Certifications() {
@@ -27,7 +28,8 @@ const certificates = [
 { id: 10, image: c10Image, title: 'Certificate 10', link: 'https://www.scholarhat.com/certificate/verify?code=UA0W021226' },
 { id: 4, image: c3Image, title: 'Certificate 4', link: 'https://verify.onwingspan.com/' },
 { id: 5, image: c4Image, title: 'Certificate 5', link: 'https://verify.onwingspan.com/' },
-{ id: 6, image: c6Image, title: 'Certificate 6', link: 'https://verify.onwingspan.com/' }
+{ id: 6, image: c6Image, title: 'Certificate 6', link: 'https://verify.onwingspan.com/' },
+{ id: 10, image: c12Image, title: 'Certificate 12', link: 'https://www.scholarhat.com/certificate/verify?code=S2DZ051226' }
 
 
 ];
